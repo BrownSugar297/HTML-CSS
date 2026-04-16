@@ -1,4 +1,4 @@
-# 🌐 HTML & CSS — Learning Repository
+# 🌐 HTML & CSS 
 
 ![HTML5](https://img.shields.io/badge/HTML-5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS-3-1572B6?style=flat-square&logo=css3&logoColor=white)

@@ -1,0 +1,12 @@
+.p1{
+    border: 5px solid red;
+    color: red;
+    border-radius: 25px;
+}
+
+#p2{
+    border-color: black;
+    border-style: dotted;
+    border-width: 5px;
+    
+}

@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+}
+.box{
+   height: 300px;
+   width: 400px;
+   text-align: center;
+   margin: auto;
+   border: 1px solid rgb(0, 0, 0,.5);
+   box-shadow: 5px 5px 5px rgb(0, 0, 0,.5), 
+     -5px -5px 5px rgb(0, 0, 0,.5) ;
+}
+.box img{
+    width: 100%;
+}
+h3{
+    
+}

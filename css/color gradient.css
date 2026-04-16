@@ -1,0 +1,15 @@
+h1{
+    color: rgb(255, 0, 0,);
+}
+h3{
+    color:rgb(0, 0, 200,0.5)
+
+}
+p{
+    color:#a7204c;
+}
+.box{
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(rgba(200,20,0)100px,green);
+}

@@ -1,0 +1,10 @@
+h2:nth-child(3){
+    color: red;
+}
+p::first-letter{
+    color: red;
+    font-size: 30px;
+}
+h1::before{
+        content: url(pic.png);
+}

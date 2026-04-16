@@ -1,0 +1,13 @@
+h1{
+    color: red;background-color: antiquewhite;
+}
+
+body{
+    background-color: aqua;
+    background-image: url(img.jpeg);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+p{
+    color: black;
+}

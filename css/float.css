@@ -1,0 +1,23 @@
+div{
+    float: left;
+}
+.box1{
+    width: 300px;
+    background-color: red;
+    height: 300px;
+}
+.box2{
+    width: 300px;
+    background-color: blue;
+    height: 300px;
+}
+.box3{
+    width: 300px;
+    background-color: green;
+    height: 300px;
+}
+.box4{
+    width: 300px;
+    background-color: yellow;
+    height: 300px;
+}

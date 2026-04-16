@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+.box{
+   height: 400px;
+   width: 400px;
+   background-color: tomato;
+   margin: 100px auto;
+   position: relative;
+   transform: translateX(100px);
+}
+.box h3{
+    color: white;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: 30%;
+    text-align: center;
+}

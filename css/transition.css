@@ -1,0 +1,17 @@
+
+.box{
+    height: 400px;
+    width: 400px;
+    background-color: tomato;
+    margin: 100px auto;
+    position: relative;
+    transition: all 0.5s linear;
+    
+ }
+ .box:hover{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: green;
+    transform: rotate(360deg);
+ }
